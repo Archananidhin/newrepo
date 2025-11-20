@@ -6,7 +6,7 @@ public class StringContainsAnotherString
 	public static void main(String[] args) 
 	{
 		String s="The richest man in babylon";
-		if(s.contains("java"))
+		if(s.contains("man"))
 		{
 			System.out.println("yes,it contains");
 		}
